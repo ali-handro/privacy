@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — «Вся РСЯ»</title>
+<style>
+  :root {
+    color-scheme: light;
+    --navy: #1B3A6B;
+    --navy-dark: #0E2342;
+    --gold: #F2B233;
+    --ink: #1F2933;
+    --muted: #5B6B7C;
+    --line: #E3E8EF;
+    --paper: #FFFFFF;
+    --bg: #F4F6F9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  header {
+    background: linear-gradient(145deg, var(--navy-dark), var(--navy));
+    color: #fff;
+    padding: 44px 20px 40px;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    text-transform: uppercase;
+  }
+  .brand::before {
+    content: "";
+    width: 28px;
+    height: 3px;
+    border-radius: 2px;
+    background: var(--gold);
+  }
+  h1 {
+    margin: 18px 0 8px;
+    font-size: clamp(28px, 6vw, 40px);
+    line-height: 1.18;
+    letter-spacing: -0.4px;
+  }
+  .updated { margin: 0; color: #C7D5E8; font-size: 15px; }
+  main { padding: 28px 20px 56px; }
+  article {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: clamp(22px, 5vw, 44px);
+    box-shadow: 0 12px 40px rgba(16, 35, 63, .07);
+  }
+  h2 {
+    margin: 34px 0 10px;
+    font-size: 20px;
+    line-height: 1.3;
+    color: var(--navy);
+  }
+  h2:first-of-type { margin-top: 0; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: #17509B; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .note {
+    margin: 20px 0 0;
+    padding: 14px 16px;
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    background: #FFF8E7;
+    font-size: 16px;
+    color: #4A3A16;
+  }
+  footer {
+    margin-top: 26px;
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">Вся РСЯ</div>
+    <h1>Политика конфиденциальности</h1>
+    <p class="updated">Дата обновления: 22 декабря 2026 года</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <h2>1. Данные на устройстве</h2>
+      <p>«Вся РСЯ» — неофициальный клиент статистики рекламной сети Яндекса (РСЯ). OAuth-токен от Яндекса и кэш статистики хранятся только на телефоне. Токен сохраняется в зашифрованном виде (Android Keystore); если системное хранилище ключей недоступно, он остаётся только в памяти до закрытия приложения и не записывается в открытом виде.</p>
+      <p>Токен передаётся только серверу Яндекса в заголовке запроса. У приложения нет собственного сервера: доходы, площадки и блоки никуда не отправляются и не синхронизируются с облаком. Кэш удаляется при отключении аккаунта.</p>
+      <p>Настройки и данные виджета на главном экране (агрегированный доход за сегодня) хранятся локально и не содержат токен.</p>
+
+      <h2>2. Подключение аккаунта РСЯ</h2>
+      <p>До подключения аккаунта приложение работает в демо-режиме и показывает демонстрационные данные. Для загрузки реальной статистики вы входите через Яндекс OAuth и разрешаете доступ к статистике РСЯ. Приложение запрашивает данные у API РСЯ от вашего имени и показывает доход, показы, клики, площадки и блоки. Отключить аккаунт и удалить сохранённый токен можно в разделе «Аккаунт».</p>
+
+      <h2>3. Реклама</h2>
+      <p>В приложении показываются баннеры Yandex Mobile Ads. По умолчанию реклама неперсонализированная. Если вы разрешите персонализацию в настройках, рекламная сеть сможет учитывать технические данные устройства, его идентификаторы и сведения о показах и кликах, чтобы подбирать объявления. Выбор можно изменить в любой момент в разделе «Настройки».</p>
+      <p>Рекламный SDK и встроенная аналитика могут автоматически получать рекламный идентификатор (AD_ID), модель устройства, версию Android и обезличенные события показа и клика. Эти данные нужны для показа рекламы и защиты от накруток; они не содержат ваши доходы и не передаются на сервер приложения, потому что его нет.</p>
+
+      <h2>4. Дети</h2>
+      <p>Приложение не собирает данные детей. Возрастной рейтинг — 12+: статистика доходов и рекламные баннеры не предназначены для маленьких детей.</p>
+
+      <h2>5. Оценки и отзывы</h2>
+      <p>Приложение не запрашивает и не сохраняет ваши оценки. Кнопка «Оценить в RuStore» открывает карточку приложения в магазине; оценку вы ставите сами средствами RuStore.</p>
+
+      <h2>6. Контакты</h2>
+      <p>По вопросам конфиденциальности и поддержки: <a href="mailto:softpuff@ya.ru">softpuff@ya.ru</a>.</p>
+
+      <p class="note">Эта страница — публичная версия политики. Тот же текст открывается в приложении: «Настройки» → «Политика конфиденциальности», а также из диалога о персонализации рекламы.</p>
+    </article>
+    <footer>
+      <p><a href="./index.html">Все документы</a> · «Вся РСЯ»</p>
+    </footer>
+  </div>
+</main>
+</body>
+</html>
